@@ -38,4 +38,4 @@ An interactive two-page Power BI dashboard designed to simulate a real football 
 ![5-Year Simulator](powerbipage2.PNG)
 
 ## Related Project
-This dashboard was built on top of the FC26 SQL scouting analysis — [view the SQL project here](https://github.com/DanPrangate/fc26-sql-scouting)
+[This dashboard was built on top of the FC26 SQL scouting analysis — [view the SQL project here](https://github.com/DanPrangate/fc26-sql-scouting)](https://github.com/DanPrangate/fc26-sql-scouting)
